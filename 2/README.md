@@ -42,9 +42,11 @@ Hint: You can use the id of the input. Verify that you have gotten the value by 
 
 The second step is to somehow get information about the username.
 
-Often, programmers get data from the internet using so called APIs. You can make a request to an API and it will give you structured data based on your request. Your browser also makes similar requests to websites, to receive the data to display the website.
+Often, programmers get data from the internet using so called APIs. API stands for Application Programming Interface. An interface defines how you talk with each other. You can imagine a vending machine, and the buttons are the interface. "Making a request to an API" is like pushing a specific button on the vending machine. You tell the vending machine what you want, and it will give it to you (if you paid enough). But in this case, instead of overpriced snacks, you will get "structured data". And instead of pressing a button, you send a web request to a server.
 
-For example, visiting https://mc-api.io/render/FACE/ByteException_/JAVA?size=256 gives you the face of the user ByteException_ on java. You can change the username in that link to get any players face. You can also get the HEAD, BUST or FULL.
+This is similar to what happens when you visit a website in your browser. In that case, the browser sends a request for a HTML page to the server, which it then displays as a website. When programmers interact with an API, they are usually not asking for a webpage to display. They are asking for specific data that their program can work with.
+
+For example, visiting https://mc-api.io/render/FACE/ByteException_/JAVA?size=256 gives you the face of the user ByteException_ on java. You can change the username in that link to get any players face. You can also get the HEAD, BUST or FULL. Something like: `/render/{type}/{username}` is called an endpoint of this API.
 
 Visiting https://mc-api.io/profile/ByteException_/JAVA will give you a lot of profile information, most importantly the UUID of the profile. It is typical structured data returned from an API.
 
